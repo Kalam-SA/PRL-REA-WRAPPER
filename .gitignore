@@ -1,0 +1,41 @@
+# Archivos de configuración con credenciales
+config.json
+config_working.json
+config_test.json
+
+# Directorio dist con ejecutable y configuración de producción
+dist/
+
+# Logs con información sensible de empresas
+logs/
+*.log
+
+# Archivos de construcción y temporales
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.exe
+*.spec
+
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de backup
+*.bak
+*.backup
+*~

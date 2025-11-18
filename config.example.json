@@ -1,0 +1,9 @@
+{
+  "airtable_token": "TU_TOKEN_AQUI",
+  "base_id": "TU_BASE_ID_AQUI", 
+  "table_name": "CI_SUBCONTRATAS",
+  "rea_url": "https://expinterweb.mites.gob.es/rea/pub/consulta.htm",
+  "batch_size": 15,
+  "delay_between_requests": 2,
+  "timeout": 30
+}
